@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142e2b">
+  <meta name="description" content="Follow Khumbu Trek from a client's first inquiry to a completed trip. A TrekOffice sales presentation.">
+  <title>TrekOffice — Every trip, connected</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slides.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#deck">Skip to presentation</a>
+  <header class="topbar">
+    <a class="brand" href="#1" aria-label="TrekOffice, first slide"><img src="assets/logo.svg" alt="TrekOffice" width="170" height="45"></a>
+    <span class="edition">KHUMBU TREK · A CLIENT JOURNEY</span>
+    <div class="tools"><button id="notes-toggle" aria-pressed="false">Presenter notes</button><button id="view-toggle" aria-pressed="false">Read all</button></div>
+  </header>
+  <main id="deck" tabindex="-1" aria-label="TrekOffice presentation"></main>
+  <footer class="controls">
+    <div><span class="counter" id="counter" aria-live="polite"></span><span class="keyboard-hint"> ← → to navigate · N for notes</span></div>
+    <nav aria-label="Slide navigation"><button id="previous" aria-label="Previous slide">←</button><label class="sr-only" for="slide-picker">Choose slide</label><select id="slide-picker"></select><button id="next" aria-label="Next slide">→</button></nav>
+  </footer>
+  <div class="progress" aria-hidden="true"><div id="progress-fill"></div></div>
+  <noscript><p class="noscript">Enable JavaScript to view this presentation.</p></noscript>
+</body>
+</html>

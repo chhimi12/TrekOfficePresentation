@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+  <title id="title">TrekOffice</title>
+  <desc id="desc">TrekOffice wordmark with a symmetrical interlocking trail hub.</desc>
+  <g transform="translate(5 8) scale(.64)">
+    <path fill="#46515A" d="M24 24h88l16 16-24 24H64v40l-24 24-16-16V24Zm208 0v88l-16 16-24-24V64h-40l-24-24 16-16h88Zm0 208h-88l-16-16 24-24h40v-40l24-24 16 16v88ZM24 232v-88l16-16 24 24v40h40l24 24-16 16H24Z"/>
+    <path fill="#2CBF76" d="m128 76 52 52-52 52-52-52 52-52Z"/>
+  </g>
+  <text x="190" y="117" font-family="Geist, Inter, Arial, sans-serif" font-size="76" font-weight="650" letter-spacing="-3">
+    <tspan fill="#46515A">Trek</tspan><tspan fill="#2CBF76">Office</tspan>
+  </text>
+</svg>
